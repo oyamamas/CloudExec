@@ -55,8 +55,8 @@ const maxExporterBodySize = 4 << 20
 
 var exportersCmd = &cobra.Command{
 	Use:   "exporters",
-	Short: "Prometheus exporters Weaknesses",
-	Long: `General Exporters Weaknesses:
+	Short: "discover & exploit Exporters",
+	Long: `discover Exporters misconfigs:
 			- /metrics and /metrics/
 			- /debug
 			- /debug/pprof/
